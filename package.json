@@ -1,0 +1,13 @@
+{
+  "name": "koan-seagull-game",
+  "version": "2.5.0",
+  "description": "KOAN Warehouse Seagull Defence – browser-based canvas game",
+  "private": true,
+  "scripts": {
+    "test": "jest --coverage",
+    "test:watch": "jest --watch"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
