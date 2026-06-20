@@ -78,11 +78,10 @@
 
     #hud {
       position: relative;
-      display: grid;
-      grid-template-columns: 1.15fr 0.95fr 1.25fr;
-      gap: 10px;
-      align-items: stretch;
-      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
       background: #08131b;
       border-bottom: 2px solid rgba(255,255,255,0.12);
       pointer-events: none;
@@ -91,28 +90,27 @@
       color: #f4f8fb;
       z-index: 4;
       flex: 0 0 auto;
+      font-size: 13px;
+      line-height: 1.3;
     }
 
     .panel {
       background: rgba(255,255,255,0.08);
       border: 1px solid rgba(255,255,255,0.16);
-      border-radius: 12px;
-      padding: 10px 12px;
-      line-height: 1.4;
-      font-size: 16px;
-      min-height: 72px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
+      border-radius: 8px;
+      padding: 4px 10px;
+      white-space: nowrap;
     }
 
+    .panel br { display: none; }
+
     .panel.center { text-align: center; }
-    .panel.right { text-align: right; }
+    .panel.right { margin-left: auto; text-align: right; }
 
     #healthWrap {
-      margin-top: 6px;
-      width: 230px;
-      height: 12px;
+      margin-left: 4px;
+      width: 100px;
+      height: 8px;
       background: rgba(255,255,255,0.2);
       border-radius: 999px;
       overflow: hidden;
@@ -373,11 +371,15 @@
       #mobileTip { display: none !important; }
 
       #hud {
+        display: grid;
         grid-template-columns: 1fr 1fr;
         gap: 6px;
         padding: 7px;
         background: rgba(5,14,20,0.98);
+        font-size: clamp(11px, 2.7vw, 14px);
       }
+
+      .panel br { display: inline; }
 
       .panel,
       .panel.center,
@@ -390,6 +392,8 @@
         border-radius: 10px;
         background: rgba(255,255,255,0.08);
         min-height: auto;
+        white-space: normal;
+        margin-left: 0;
       }
 
       .panel.right {
@@ -401,6 +405,7 @@
         max-width: 170px;
         height: 10px;
         margin-top: 4px;
+        margin-left: 0;
       }
 
       #mobileControls {
